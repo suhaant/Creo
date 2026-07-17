@@ -1,0 +1,19 @@
+# Pomerium reverse proxy in front of creo.
+#
+#   1) fill in idp_client_id / idp_client_secret in config.yaml
+#   2) start creo normally (npm run dev) on the host
+#   3) from this folder:  docker compose up
+#   4) set POMERIUM_ENFORCE=1 in ../.env and restart creo
+#   5) open https://creo.localhost.pomerium.io:8443
+#
+# host.docker.internal lets the container reach the app running on your host.
+services:
+  pomerium:
+    image: pomerium/pomerium:latest
+    volumes:
+      - ./config.yaml:/pomerium/config.yaml:ro
+    ports:
+      - "8443:8443"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

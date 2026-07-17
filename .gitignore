@@ -1,0 +1,18 @@
+node_modules/
+dist/
+build/
+
+# holds your real Google OAuth client secret once filled in
+pomerium/config.yaml
+.env
+.env.local
+*.log
+.DS_Store
+
+# runtime artifacts (uploaded/recorded/edited video)
+apps/server/storage/
+apps/server/tmp/
+*.mp4
+*.mov
+*.webm
+!fixtures/**/*.mp4

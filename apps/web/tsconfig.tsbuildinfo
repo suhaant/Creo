@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/state.tsx","./src/screens/editscreen.tsx","./src/screens/intentscreen.tsx","./src/screens/publishscreen.tsx","./src/screens/recordscreen.tsx","./src/screens/retentionscreen.tsx","./src/screens/scriptscreen.tsx","./src/screens/voicescreen.tsx"],"version":"5.9.3"}

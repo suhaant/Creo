@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fixture-1",
+    "url": "https://www.instagram.com/reel/DEMO_TECH_1/",
+    "caption": "POV: your code works on your machine but not in prod 💀 here's the 3-line fix nobody tells you about #devlife #coding",
+    "transcript": "You ever push code that works perfectly on your machine and then prod just... dies? Here's why. It's almost always environment variables. Watch this. One command, dockerize it, done. Follow for more dev tips.",
+    "likes": 48210,
+    "views": 612000,
+    "durationSec": 31,
+    "source": "fixture"
+  },
+  {
+    "id": "fixture-2",
+    "url": "https://www.instagram.com/reel/DEMO_TECH_2/",
+    "caption": "the git command that saved my job 😅 stop force pushing to main #github #softwareengineer",
+    "transcript": "Stop. Before you force push to main, run this. git reflog. It's a time machine for your repo. I recovered three days of deleted work with it last week. Save this for when you panic.",
+    "likes": 39840,
+    "views": 501300,
+    "durationSec": 28,
+    "source": "fixture"
+  }
+]

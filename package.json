@@ -1,0 +1,23 @@
+{
+  "name": "creo",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Speak an idea, get a publish-ready Instagram Reel that already knows where it'll lose viewers.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,magenta \"npm run dev -w @creo/server\" \"npm run dev -w @creo/web\"",
+    "dev:server": "npm run dev -w @creo/server",
+    "dev:web": "npm run dev -w @creo/web",
+    "build": "npm run build -w @creo/shared && npm run build -w @creo/server && npm run build -w @creo/web",
+    "typecheck": "npm run typecheck -w @creo/shared && npm run typecheck -w @creo/server && npm run typecheck -w @creo/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
